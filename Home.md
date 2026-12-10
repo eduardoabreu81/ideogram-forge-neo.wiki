@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="media/banner.jpg" alt="Ideogram for Forge Neo banner"/>
+</p>
+
 # Ideogram for Forge Neo
 
 Generate pictures with **[Ideogram 4](https://github.com/ideogram-oss/ideogram4)** and generate or edit them with **[Ideogram 4.6 dev](https://huggingface.co/ideogram-ai/Ideogram-4.6-dev)** inside [Forge Neo](https://github.com/Haoming02/sd-webui-forge-classic/tree/neo). You use the checkpoint list, the prompt box and the **Generate** button you already know; the extension runs Ideogram's own model, guidance, schedules, editing and Magic Prompt on Forge's memory management, samplers and LoRAs.
