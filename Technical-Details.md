@@ -59,4 +59,4 @@ Ideogram's official prompts, on Forge's own Qwen3-VL layers with a key-value cac
 
 ## What the extension changes in Forge
 
-Nothing on disk. At start-up it adds, in memory: the Ideogram model class to Forge's loader, the schedule types, the `ideogram` preset, the settings, the accordion, the API route, and hooks around prompt processing (for JSON captions' `#` colours) and sampling (for the guidance and the edit size). With another Ideogram extension installed, or an incompatible Forge, it adds nothing.
+Nothing on disk. At start-up it adds, in memory: the Ideogram model class to Forge's loader, the schedule types, the `Ideogram` preset (`ideogram` on an older Forge Neo), the settings, the accordion, the API route, and hooks around prompt processing (for JSON captions' `#` colours) and sampling (for the guidance and the edit size). With another Ideogram extension installed, or an incompatible Forge, it adds nothing.

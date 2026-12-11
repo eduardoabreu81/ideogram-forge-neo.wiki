@@ -14,7 +14,7 @@ requests.post(f"{URL}/sdapi/v1/options", json={
     "sd_model_checkpoint": "ideogram_4.6_int8_convrot.safetensors",
     "forge_additional_modules": ["<forge>/models/text_encoder/qwen3vl_8b_fp8_scaled.safetensors",
                                  "<forge>/models/VAE/flux2-vae.safetensors"],
-    "forge_preset": "ideogram",
+    "forge_preset": "Ideogram",  # "ideogram" on an older Forge Neo
 })
 picture = requests.post(f"{URL}/sdapi/v1/txt2img", json={
     "prompt": "a chalkboard menu for a coffee shop called \"Aurora Coffee\"",

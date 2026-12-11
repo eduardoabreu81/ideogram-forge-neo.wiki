@@ -29,7 +29,7 @@ Comfy-Org/Ideogram-4 downloads without signing in. Ideogram's own repository for
 
 ## 3. Select them
 
-1. **UI Preset**: `ideogram`
+1. **UI Preset**: `Ideogram` (`ideogram` on an older Forge Neo)
 2. **Checkpoint**: the Ideogram file
 3. **VAE / Text Encoder**: `qwen3vl_8b_fp8_scaled` **and** `flux2-vae` (both)
 

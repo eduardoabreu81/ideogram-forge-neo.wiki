@@ -41,6 +41,6 @@ Everything is under **Settings → Extensions → Ideogram**. The defaults follo
 
 | Where | Setting | |
 | :--- | :--- | :--- |
-| Top bar | **UI Preset** `ideogram` | Ideogram 4's sampler, schedule, steps and CFG |
+| Top bar | **UI Preset** `Ideogram` (`ideogram` on an older Forge Neo) | Ideogram 4's sampler, schedule, steps and CFG |
 | Top bar | **VAE / Text Encoder** | both `qwen3vl_8b_...` and `flux2-vae` |
 | Settings → Stable Diffusion | **Prompt comments** | may stay on: a JSON caption's `#` colours are recovered ([Troubleshooting](https://github.com/eduardoabreu81/ideogram-forge-neo/wiki/Troubleshooting#image-blocked-by-safety-filter)) |
