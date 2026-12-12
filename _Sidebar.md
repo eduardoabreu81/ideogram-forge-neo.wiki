@@ -38,5 +38,6 @@
 - [API](https://github.com/eduardoabreu81/ideogram-forge-neo/wiki/API)
 - [Troubleshooting](https://github.com/eduardoabreu81/ideogram-forge-neo/wiki/Troubleshooting)
 - [Technical Details](https://github.com/eduardoabreu81/ideogram-forge-neo/wiki/Technical-Details)
+- [Changelog](https://github.com/eduardoabreu81/ideogram-forge-neo/wiki/Changelog)
 
 [Repository](https://github.com/eduardoabreu81/ideogram-forge-neo) · [Issues](https://github.com/eduardoabreu81/ideogram-forge-neo/issues)
