@@ -28,6 +28,7 @@ Generate pictures with **[Ideogram 4](https://github.com/ideogram-oss/ideogram4)
 | Edit a picture | [Editing](https://github.com/eduardoabreu81/ideogram-forge-neo/wiki/Editing) |
 | How fast, how much memory | [Performance and Memory](https://github.com/eduardoabreu81/ideogram-forge-neo/wiki/Performance-and-Memory) |
 | Something went wrong | [Troubleshooting](https://github.com/eduardoabreu81/ideogram-forge-neo/wiki/Troubleshooting) |
+| What changed in each version | [Changelog](https://github.com/eduardoabreu81/ideogram-forge-neo/wiki/Changelog) |
 
 ## About the pictures in this wiki
 
