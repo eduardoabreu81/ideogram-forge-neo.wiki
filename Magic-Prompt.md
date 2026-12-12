@@ -106,3 +106,19 @@ Any `.safetensors` with "magic" and "prompt" in its name is found. Without it, t
 | Edit instruction (one step, ~250 tokens) | ~25 s |
 
 It writes about 12 tokens per second in bfloat16. On RTX 20 cards and older it runs in float32 and takes longer. The console shows each step's tokens and time.
+
+### On cards with 12 GB or less
+
+The Qwen3-VL text encoder (about 10 GB) doesn't fit on these cards, so Forge keeps part of it in system RAM and brings it over for every token: that copy is most of the time a caption takes. Since v0.2.3, while Magic Prompt writes:
+
+- the text encoder's word table (1.2 GB, read one word at a time) and, in txt2img, its vision part (0.6 GB) wait in RAM, so their room on the GPU holds the parts that work on every word
+- the Magic Prompt LoRA leaves the GPU when it finishes (before, it stayed there and took 0.84 GB from the next pass and from your generations)
+
+Your next generation loads the text encoder as usual. Measured on an 8 GB card (Radeon RX 7600M XT), the same prompt and seed:
+
+| | v0.2.2 | v0.2.3 |
+| :--- | :---: | :---: |
+| Text encoder kept in RAM while it writes | 4.2 GB | 1.2-1.5 GB |
+| 64 tokens | 498 s | 249-366 s |
+
+The console line `loaded partially; ... MB loaded, ... MB offloaded` just before `[Ideogram] Magic Prompt:` shows how much stays in RAM on your card. Forge's `--pin-shared-memory` launch argument may make that copy faster.

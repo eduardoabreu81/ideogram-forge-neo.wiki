@@ -57,6 +57,8 @@ A LoRA tagged inside an element is loaded as low-rank pairs; forward hooks on ea
 
 Ideogram's official prompts, on Forge's own Qwen3-VL layers with a key-value cache and the Magic Prompt LoRA as forward hooks (rank 128, attention and MLP of the language model, and the vision tower). Text-to-image runs two prompts: a brief, then the caption for the aspect ratio; edits run one prompt with the pictures through the vision tower. Generation runs in bfloat16 where the card has it: Forge runs the text encoder in float32, which is right for one encoding pass but would cast every weight again for each generated token.
 
+When the text encoder doesn't fit, Forge loads its biggest modules first and keeps the rest in RAM, copied over for every token. The biggest is `embed_tokens` (1.19 GB in bf16), which generation reads one row of per token. So while Magic Prompt writes, the text encoder is unloaded and loaded again with `embed_tokens` replaced by a module without parameters that looks the rows up in RAM, and, without pictures, with the vision tower (0.59 GB) out of sight; at the end it is unloaded again and both are put back. A LoRA Forge merges into either of them, or a quantized table, keeps the usual load. The LoRA's weights on the GPU are dropped when the block ends.
+
 ## What the extension changes in Forge
 
 Nothing on disk. At start-up it adds, in memory: the Ideogram model class to Forge's loader, the schedule types, the `Ideogram` preset (`ideogram` on an older Forge Neo), the settings, the accordion, the API route, and hooks around prompt processing (for JSON captions' `#` colours) and sampling (for the guidance and the edit size). With another Ideogram extension installed, or an incompatible Forge, it adds nothing.

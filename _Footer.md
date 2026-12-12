@@ -1,4 +1,4 @@
-**Version 0.1.0** - Ideogram 4 and Ideogram 4.6 dev in Forge Neo. [README](https://github.com/eduardoabreu81/ideogram-forge-neo) · [Getting Started](https://github.com/eduardoabreu81/ideogram-forge-neo/wiki/Getting-Started)
+**Version 0.2.3** - Ideogram 4 and Ideogram 4.6 dev in Forge Neo. [README](https://github.com/eduardoabreu81/ideogram-forge-neo) · [Getting Started](https://github.com/eduardoabreu81/ideogram-forge-neo/wiki/Getting-Started)
 
 <div align="center">
 

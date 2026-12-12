@@ -59,6 +59,8 @@ A text-to-image caption is written in two steps, about 1300 tokens in all: 90-12
 [Ideogram] Magic Prompt: 817 tokens in 62.7s (bfloat16)
 ```
 
+On a card with 12 GB or less, part of the text encoder stays in system RAM and comes over for every token, a few tokens per second at most. Update to v0.2.3 or newer (Extensions → Check for updates): it leaves more room on the GPU for the text encoder while Magic Prompt writes, about twice as fast on an 8 GB card. The line `loaded partially; ... MB offloaded` just before the Magic Prompt line shows how much stays in RAM ([Magic Prompt](https://github.com/eduardoabreu81/ideogram-forge-neo/wiki/Magic-Prompt#on-cards-with-12-gb-or-less)).
+
 ## An edit changed the whole picture, or nothing
 
 - **Denoising strength must be 1** for an edit. Below 1 it is not an Ideogram edit

@@ -27,6 +27,8 @@ Ideogram 4 with guidance runs two passes per step (the prompt's and the uncondit
 
 About 12 tokens per second in bfloat16 on the A40; on cards without bfloat16 (RTX 20 and older) it runs in float32 and is slower.
 
+On a card where the text encoder doesn't fit, the part kept in RAM is brought over for every token and sets the speed. Since v0.2.3 Magic Prompt loads the text encoder without its word table and, in txt2img, without its vision part, and its LoRA leaves the GPU when it finishes: on an 8 GB card the part kept in RAM went from 4.2 GB to 1.2-1.5 GB and writing took about half the time ([Magic Prompt](https://github.com/eduardoabreu81/ideogram-forge-neo/wiki/Magic-Prompt#on-cards-with-12-gb-or-less)).
+
 ## Memory
 
 Forge keeps models in VRAM as long as they fit, so on a 48 GB card the peak is "everything loaded", not the minimum:
