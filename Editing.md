@@ -10,6 +10,7 @@ Ideogram 4.6 dev edits a picture from a sentence: say what should change, and ev
 - [Sizes](#sizes)
 - [Writing edit instructions](#writing-edit-instructions)
 - [Editing several times](#editing-several-times)
+- [Any seed works](#any-seed-works)
 - [Plain img2img](#plain-img2img)
 
 ---
@@ -89,6 +90,16 @@ Pictures up to 4096x4096 pixels are edited at their size. Turn **[Ideogram 4.6] 
 ## Editing several times
 
 Send the result back to img2img (**Send to img2img** under the picture) and write the next change. Snapback keeps everything you did not touch from drifting, edit after edit.
+
+## Any seed works
+
+A picture grows from random noise, and the seed and the size decide that noise. Before version 0.3.0, an edit with the seed and size that had made its picture started from the very noise the picture had grown from: the model drew the same picture again, and the edit was ignored, whole or in part.
+
+![A couple running in a rainy street at night; the edit to snow before version 0.3.0, unchanged; and the edit now, with snow on the street](media/edit-same-seed.jpg)
+
+*"Turn the rainy night into a snowy winter morning with snow on the street and on the umbrella, keep the couple and the signs", with the seed that made the picture: the picture, the edit before version 0.3.0, and the edit now.*
+
+The extension now shuffles the starting noise of every edit, in an order that follows from the reference pictures. The same seed, settings and pictures still give the same edit; it does not match the one an older version made with that seed. Pictures made from text do not change.
 
 ## Combining pictures
 

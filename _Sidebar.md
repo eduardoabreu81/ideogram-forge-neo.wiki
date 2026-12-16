@@ -8,6 +8,7 @@
 - [Models and Files](https://github.com/eduardoabreu81/ideogram-forge-neo/wiki/Models-and-Files)
 - [Ideogram 4 or 4.6](https://github.com/eduardoabreu81/ideogram-forge-neo/wiki/Ideogram-4-or-4.6)
 - [Examples](https://github.com/eduardoabreu81/ideogram-forge-neo/wiki/Examples)
+- [reForge](https://github.com/eduardoabreu81/ideogram-forge-neo/wiki/reForge)
 
 **Making pictures**
 

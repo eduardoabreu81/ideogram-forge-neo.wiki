@@ -1,6 +1,6 @@
 # Settings
 
-Everything is under **Settings → Extensions → Ideogram**. The defaults follow Ideogram's own pipeline; you rarely need to change them. Changes apply from the next generation.
+Everything is under **Settings → Extensions → Ideogram**. The defaults follow Ideogram's own pipeline; you rarely need to change them. Changes apply from the next generation. On [reForge](https://github.com/eduardoabreu81/ideogram-forge-neo/wiki/reForge) the page is **Settings → Ideogram** and has the options of Ideogram 4's guidance, the LoRAs per box and the JSON captions.
 
 ## Ideogram 4.6: editing and references
 

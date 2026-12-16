@@ -6,6 +6,7 @@
 - [The picture is noise, grey or grainy](#the-picture-is-noise-grey-or-grainy)
 - ["Image blocked by safety filter"](#image-blocked-by-safety-filter)
 - [Ideogram 4 pictures look burnt with a LoRA](#ideogram-4-pictures-look-burnt-with-a-lora)
+- [Ideogram 4's colours are too strong without a LoRA](#ideogram-4s-colours-are-too-strong-without-a-lora)
 - [Magic Prompt says the LoRA is missing](#magic-prompt-says-the-lora-is-missing)
 - [Magic Prompt is slow](#magic-prompt-is-slow)
 - [An edit changed the whole picture, or nothing](#an-edit-changed-the-whole-picture-or-nothing)
@@ -47,6 +48,10 @@ If you still see it, check that the JSON is valid (the console lists what the ca
 
 Dark backgrounds, oversaturated colours, the scene replaced by the LoRA's training pictures: the LoRA acted in the main pass but not in the unconditional one, and Ideogram 4's guidance multiplied its effect about 7 times. Keep **[Ideogram 4] The prompt's LoRAs in the unconditional model too** on (the default). See [LoRAs and Ideogram 4's guidance](https://github.com/eduardoabreu81/ideogram-forge-neo/wiki/LoRAs#loras-and-ideogram-4s-guidance).
 
+## Ideogram 4's colours are too strong without a LoRA
+
+The negative prompt is running instead of the unconditional model. With the model in its folder, the console says `[Ideogram] unconditional model ... loaded` at the first generation. Before version 0.3.0 the extension did not find it when the folder was a link to another place: update the extension.
+
 ## Magic Prompt says the LoRA is missing
 
 A warning stays on screen with where to download it: the official file from the `loras` folder of ideogram-ai/Ideogram-4.6-dev-Comfy (accept the license first), or `ideogram46_magic_prompt_bf16.safetensors` from the public copy AI-Joe-git/Ideogram-4.6-dev-ComfyUI-INT8. Put it in `models/Lora`. Any file with "magic" and "prompt" in its name is found.
@@ -66,6 +71,7 @@ On a card with 12 GB or less, part of the text encoder stays in system RAM and c
 - **Denoising strength must be 1** for an edit. Below 1 it is not an Ideogram edit
 - **Ideogram 4.6 only**: Ideogram 4 cannot edit; with it, img2img is plain image-to-image
 - **[Ideogram 4.6] Enable Reference** must be on
+- **Update the extension**: before version 0.3.0, an edit with the seed and size that had made its picture was ignored, whole or in part ([Any seed works](https://github.com/eduardoabreu81/ideogram-forge-neo/wiki/Editing#any-seed-works))
 - Write the change and what stays: "Change the sign to say OPEN LATE. Keep everything else the same."
 - A restyle ("turn it into a watercolor") needs **Snapback off**, otherwise Snapback brings most of the original back
 

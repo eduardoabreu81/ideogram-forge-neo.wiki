@@ -1,6 +1,6 @@
 # LoRAs per Box
 
-Write a `<lora:...>` tag inside one element of a JSON caption, and that LoRA acts **only inside the element's box** (and on the element's own words). Everything else in the picture is made without it.
+Write a `<lora:...>` tag inside one element of a JSON caption, and that LoRA acts **only inside the element's box** (and on the element's own words). Everything else in the picture is made without it. It works on Forge Neo and on [reForge](https://github.com/eduardoabreu81/ideogram-forge-neo/wiki/reForge#loras-per-box).
 
 ![The cat and dog four times: no LoRA, the yarn-art LoRA in the cat's box only, in the dog's box only, and on the whole picture](media/regional-lora.jpg)
 

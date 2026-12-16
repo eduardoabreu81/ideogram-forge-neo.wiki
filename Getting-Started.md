@@ -1,6 +1,6 @@
 # Getting Started
 
-From an empty Forge Neo to your first Ideogram picture.
+From an empty Forge Neo to your first Ideogram picture. On reForge, see [reForge](https://github.com/eduardoabreu81/ideogram-forge-neo/wiki/reForge).
 
 ## 1. Install the extension
 
@@ -9,7 +9,7 @@ From an empty Forge Neo to your first Ideogram picture.
 3. Restart Forge. The console says:
 
 ```
-[Ideogram] native backend 0.1.0 enabled (Ideogram 4 and 4.6; torch ...)
+[Ideogram] native backend 0.3.0 enabled (Ideogram 4 and 4.6; torch ...)
 ```
 
 If it says the extension is disabled instead, the console line tells you why (an old Forge Neo, or another Ideogram extension installed: keep only one).
