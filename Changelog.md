@@ -2,6 +2,13 @@
 
 See also the [releases](https://github.com/eduardoabreu81/ideogram-forge-neo/releases).
 
+## v0.3.0 - reForge, And Edits With Any Seed
+
+- **Runs on reForge** - on [reForge](https://github.com/Panchovix/stable-diffusion-webui-reForge) (Panchovix, Gradio 6) the extension adds what its own Ideogram lacks. For Ideogram 4: Ideogram's guidance, schedules, latent statistics and Magic Prompt. For Ideogram 4 and 4.6: JSON captions with `#` colours, which reForge cuts as prompt comments, and LoRAs per box
+- **Edits no longer ignored** - with Ideogram 4.6, editing a picture with the seed and size that made it changed little or nothing. Any seed works now, on both. Edits with the same seed and settings as before come out different; text-to-image pictures stay the same
+- **Finds models in linked folders** - Ideogram 4's unconditional model and the Magic Prompt LoRA were missed when their folder was a link to another place, so the negative prompt ran instead and colours came out too strong
+- **Schedules follow the picture's size again** - since Forge Neo's update of December 13, 2026, the Ideogram schedules ran as for 1024x1024 at every size
+
 ## v0.2.3 - Faster Magic Prompt On Smaller Cards
 
 - **Magic Prompt gives the GPU memory back** - its LoRA (0.84 GB) stayed on the GPU after the first use, so the text encoder's next pass and your generations had that much less room; it now leaves when Magic Prompt finishes ([#1](https://github.com/eduardoabreu81/ideogram-forge-neo/issues/1), thanks to [@Saucermote](https://github.com/Saucermote))
