@@ -2,6 +2,10 @@
 
 See also the [releases](https://github.com/eduardoabreu81/ideogram-forge-neo/releases).
 
+## v0.3.1 - Off reForge's Verified List
+
+- **Off reForge's list of verified scripts** - the extension no longer adds itself to it, so reForge decides which scripts it has verified. reForge's notice about scripts not verified with a model family may name this extension again
+
 ## v0.3.0 - reForge, And Edits With Any Seed
 
 - **Runs on reForge** - on [reForge](https://github.com/Panchovix/stable-diffusion-webui-reForge) (Panchovix, Gradio 6) the extension adds what its own Ideogram lacks. For Ideogram 4: Ideogram's guidance, schedules, latent statistics and Magic Prompt. For Ideogram 4 and 4.6: JSON captions with `#` colours, which reForge cuts as prompt comments, and LoRAs per box
